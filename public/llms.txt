@@ -1,0 +1,72 @@
+# Zuxop — Marketplace Digital Terpercaya Indonesia
+
+Zuxop adalah marketplace digital terpercaya yang menyediakan Apps Premium, Nomor Virtual (Nokos), Top Up Game, dan PPOB untuk Indonesia, Malaysia, Singapore, dan global.
+
+## Layanan Utama
+
+- **Apps Premium**: Netflix, Spotify, ChatGPT Plus, Canva Pro, YouTube Premium, Microsoft 365, Adobe Creative Cloud, NordVPN — [Lihat semua produk](https://zuxop.com/products)
+- **Nomor Virtual (Nokos)**: Beli nomor virtual dari 180+ negara untuk verifikasi OTP — [Beli Nomor Virtual](https://zuxop.com/nokos)
+- **Top Up Game**: Mobile Legends, Free Fire, PUBG, Genshin Impact, Valorant — [Top Up Sekarang](https://zuxop.com/games)
+- **PPOB**: Pulsa, Paket Data, Token PLN, PDAM, BPJS, Internet, TV Kabel — [Bayar Tagihan](https://zuxop.com/ppob)
+
+## Halaman Utama
+
+- [Beranda](https://zuxop.com/)
+- [Semua Produk Apps Premium](https://zuxop.com/products)
+- [Nomor Virtual / Nokos](https://zuxop.com/nokos)
+- [Top Up Game](https://zuxop.com/games)
+- [PPOB & Tagihan](https://zuxop.com/ppob)
+- [Jasa Digital](https://zuxop.com/jasa)
+- [Affiliate Program](https://zuxop.com/affiliate)
+- [Kalkulator Fee Shopee & TikTok](https://zuxop.com/fee-calculator)
+- [ZUX Coin Cashback](https://zuxop.com/coin-cashback)
+- [FAQ](https://zuxop.com/faq)
+- [Artikel & Blog](https://zuxop.com/articles)
+
+## Produk Populer
+
+- [Netflix Premium](https://zuxop.com/product/netflix-premium)
+- [Spotify Premium](https://zuxop.com/product/spotify-premium)
+- [ChatGPT Plus](https://zuxop.com/product/chatgpt-plus)
+- [Canva Pro](https://zuxop.com/product/canva-pro)
+- [YouTube Premium](https://zuxop.com/product/youtube-premium)
+- [Microsoft 365](https://zuxop.com/product/microsoft-365)
+- [Claude AI Pro](https://zuxop.com/product/claude-ai)
+- [NordVPN](https://zuxop.com/product/nordvpn)
+
+## Nokos — Negara Tersedia
+
+- [Indonesia](https://zuxop.com/nokos/indonesia)
+- [Amerika Serikat](https://zuxop.com/nokos/amerika-serikat)
+- [India](https://zuxop.com/nokos/india)
+- [Malaysia](https://zuxop.com/nokos/malaysia)
+- [Rusia](https://zuxop.com/nokos/rusia)
+- [Semua Negara Nokos](https://zuxop.com/nokos/negara)
+
+## API & Developer
+
+- [Products API](https://zuxop.com/api/products)
+- [Nokos Catalog API](https://zuxop.com/api/nokos/catalog)
+- [Sitemap XML](https://zuxop.com/sitemap.xml)
+- [Robots.txt](https://zuxop.com/robots.txt)
+
+## Informasi Bisnis
+
+- Website: [https://zuxop.com](https://zuxop.com)
+- WhatsApp: +62-858-3027-7488
+- Instagram: [@zuxop.store](https://www.instagram.com/zuxop.store)
+- Email: support@zuxop.com
+- Support: 24/7
+
+## Harga & Pembayaran
+
+- Currency: IDR, USD, MYR, USDT
+- Metode: QRIS, Transfer Bank, OVO, DANA, GoPay, Kripto
+- Range Harga: Rp 2.000 – Rp 500.000
+- Cashback: ZUX Coin di setiap pembelian
+
+## Syarat & Ketentuan
+
+- [Terms of Service](https://zuxop.com/terms)
+- [Privacy Policy](https://zuxop.com/privacy)
+- [Refund Policy](https://zuxop.com/refund)

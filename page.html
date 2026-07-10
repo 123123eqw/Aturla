@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="/@vite/client"></script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!--
+      CSP is now served as a response header by Vercel (vercel.json). Centralising
+      the policy in one place makes audits simpler and prevents drift between
+      the dev meta tag and the production header.
+    -->
+
+    <!-- Cache: Let Vercel CDN handle caching via headers, not meta tags -->
+    <!-- Removed no-cache meta tags that were hurting performance -->
+
+    <!-- Critical Resource Hints -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://cwuyvdujjyflquoksqww.supabase.co" />
+    <link rel="preconnect" href="https://cwuyvdujjyflquoksqww.supabase.co" crossorigin />
+    <link rel="dns-prefetch" href="https://img.icons8.com" />
+    <link rel="dns-prefetch" href="https://flagcdn.com" />
+
+    <!-- OG image is only used in <meta property="og:image"> tags (social sharing),
+         NOT visually rendered on the page. A <link rel="preload"> here causes the
+         "preloaded but not used" browser warning because the image is never painted.
+         Social crawlers (Facebook, Twitter) parse the og:image meta tag separately. -->
+
+    <!-- Favicon loaded normally (preloaded resources warning fixed) -->
+    <!-- Note: Vite will inject correct modulepreload during build -->
+
+    <!-- Critical CSS inline placeholder (replaced during build) -->
+    <style id="critical-css">
+      /* Critical above-the-fold styles */
+      *,::before,::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}
+      html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Poppins,Inter,system-ui,sans-serif}
+      body{margin:0;line-height:inherit;background-color:#0f172a;color:#f8fafc}
+      #root{display:flex;min-height:100vh;flex-direction:column}
+      .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+    </style>
+
+    <!-- Fonts — load via media="print" swap so the request never blocks
+         first paint. The browser still receives the stylesheet, just at
+         lower priority. The <noscript> fallback covers JS-disabled users. -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+      media="print"
+      onload="this.media='all'"
+      crossorigin />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" /></noscript>
+
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Icons -->
+    <link rel="apple-touch-icon" href="/icons/icon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/icons/icon-96x96.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+
+    <!-- Primary Meta -->
+    <title>Zuxop – Beli Apps Premium, Nokos, Top Up Game & PPOB Murah</title>
+    <meta name="description" content="Marketplace digital terpercaya untuk Apps Premium, Nomor Virtual (Nokos), Top Up Game, Pulsa, Paket Data, dan Bayar Tagihan. Proses instant, harga murah, support 24 jam.">
+    <meta name="keywords" content="apps premium murah, beli akun premium, nokos indonesia, virtual number murah, top up game murah, diamond ml murah, pulsa murah, paket data murah, token listrik, bayar tagihan online, ppob, jasa digital zuxop">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://zuxop.com/" />
+
+    <!-- Search Engine Verification -->
+    <meta name="google-site-verification" content="5V7TWMcvY1CO3wWPrDYA2WDDmlcawKAtthMr2QnTYnM">
+    <meta name="msvalidate.01" content="239D5B55F52980549ED332A84267E36A">
+    <meta name="yandex-verification" content="6d8bc0983180f87f">
+
+    <!-- Geo & International Targeting -->
+    <!-- Primary market: Indonesia, Secondary: Malaysia, Global (Nokos serves 180+ countries) -->
+    <meta name="geo.region" content="ID">
+    <meta name="geo.placename" content="Indonesia">
+    <meta name="language" content="Indonesian, English, Malay">
+    <meta name="content-language" content="id, en, ms">
+    <meta name="target" content="all">
+    <meta name="audience" content="all">
+    <meta name="distribution" content="global">
+    <meta name="coverage" content="Worldwide">
+    <meta name="rating" content="General">
+
+    <!-- IndexNow Key -->
+    <link rel="indexnow" href="https://zuxop.com/d825132be12c9addee11fbe191a926d1.txt">
+
+    <!-- Hreflang — International language targeting -->
+    <link rel="alternate" hreflang="id" href="https://zuxop.com/id/">
+    <link rel="alternate" hreflang="en" href="https://zuxop.com/en/">
+    <link rel="alternate" hreflang="ms" href="https://zuxop.com/ms/">
+    <!-- Extended regional hreflang for South-East Asia & global markets -->
+    <link rel="alternate" hreflang="id-ID" href="https://zuxop.com/id/">
+    <link rel="alternate" hreflang="en-US" href="https://zuxop.com/en/">
+    <link rel="alternate" hreflang="en-GB" href="https://zuxop.com/en/">
+    <link rel="alternate" hreflang="en-AU" href="https://zuxop.com/en/">
+    <link rel="alternate" hreflang="en-SG" href="https://zuxop.com/en/">
+    <link rel="alternate" hreflang="ms-MY" href="https://zuxop.com/ms/">
+    <link rel="alternate" hreflang="ms-SG" href="https://zuxop.com/ms/">
+    <!-- [AUDIT-S2] Modified for SEO optimization — x-default points to default locale /id/ for cleaner hreflang semantics -->
+    <link rel="alternate" hreflang="x-default" href="https://zuxop.com/id/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zuxop.com/">
+    <meta property="og:title" content="Zuxop – Beli Apps Premium, Nokos, Top Up Game & PPOB Murah">
+    <meta property="og:description" content="Marketplace digital terpercaya untuk Apps Premium, Nomor Virtual (Nokos), Top Up Game, Pulsa, Paket Data, dan Bayar Tagihan. Proses instant, harga murah, support 24 jam.">
+    <meta property="og:image" content="https://zuxop.com/og-image.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Zuxop – Marketplace Digital Terpercaya Indonesia">
+    <!-- Fallback OG image for platforms that don't support WebP -->
+    <meta property="og:image" content="https://zuxop.com/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ms_MY">
+    <meta property="og:site_name" content="Zuxop">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@zuxopstore">
+    <meta name="twitter:title" content="Zuxop – Beli Apps Premium, Nokos, Top Up Game & PPOB Murah">
+    <meta name="twitter:description" content="Marketplace digital terpercaya untuk Apps Premium, Nomor Virtual (Nokos), Top Up Game, Pulsa, Paket Data, dan Bayar Tagihan. Proses instant, harga murah, support 24 jam.">
+    <meta name="twitter:image" content="https://zuxop.com/og-image.jpg">
+
+    <!-- PWA & Mobile -->
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="application-name" content="Zuxop" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Zuxop" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="msapplication-TileColor" content="#0f172a" />
+
+    <!-- Schema: Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://zuxop.com/#organization",
+      "name": "Zuxop",
+      "alternateName": ["Zuxop Store", "Zuxop Digital", "zuxop.com"],
+      "url": "https://zuxop.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://zuxop.com/icons/icon-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://zuxop.com/og-image.webp",
+      "description": "Zuxop adalah marketplace digital terpercaya di Indonesia yang menyediakan Apps Premium (Netflix, Spotify, ChatGPT Plus, Canva Pro), Nomor Virtual (Nokos) dari 180+ negara, Top Up Game (Mobile Legends, Free Fire, PUBG), PPOB, dan Jasa Digital.",
+      "foundingDate": "2023",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+62-858-3027-7488",
+        "availableLanguage": ["Indonesian", "English", "Malay"],
+        "areaServed": ["ID", "MY", "SG", "PH", "TH", "VN", "AU", "US", "GB"],
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "opens": "00:00",
+          "closes": "23:59",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
+        }
+      },
+      "areaServed": [
+        {"@type": "Country", "name": "Indonesia"},
+        {"@type": "Country", "name": "Malaysia"},
+        {"@type": "Country", "name": "Singapore"},
+        {"@type": "Place", "name": "Worldwide"}
+      ],
+      "knowsAbout": [
+        "Virtual Number Service",
+        "Nomor Virtual",
+        "Apps Premium Indonesia",
+        "Top Up Game",
+        "PPOB Indonesia",
+        "OTP Verification",
+        "ChatGPT Plus Indonesia",
+        "Mobile Legends Diamond",
+        "Fee Calculator Shopee TikTok",
+        "AI Prompt Engineering"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/zuxop.store",
+        "https://twitter.com/zuxopstore",
+        "https://t.me/zuxopstore",
+        "https://youtube.com/@zuxopstore",
+        "https://www.tiktok.com/@zuxopstore"
+      ],
+      "knowsLanguage": ["id", "en", "ms"]
+    }
+    </script>
+
+    <!-- Schema: WebSite -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Zuxop",
+      "url": "https://zuxop.com",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://zuxop.com/?search={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- AI Search Discovery -->
+    <link rel="alternate" type="text/plain" href="https://zuxop.com/llms.txt" title="LLMs.txt">
+    <link rel="alternate" type="text/plain" href="https://zuxop.com/llms-full.txt" title="LLMs-Full.txt">
+    <link rel="alternate" type="application/ld+json" href="https://zuxop.com/entity.json" title="Entity JSON-LD">
+    <link rel="alternate" type="application/json" href="https://zuxop.com/context.json" title="Site Context">
+    <link rel="alternate" type="application/json" href="https://zuxop.com/pricing.json" title="Pricing Data">
+
+    <!-- Schema: OnlineStore / LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "OnlineStore",
+      "name": "Zuxop",
+      "url": "https://zuxop.com",
+      "logo": "https://zuxop.com/icons/icon-512x512.png",
+      "image": "https://zuxop.com/og-image.jpg",
+      "description": "Marketplace digital terpercaya untuk Apps Premium, Nomor Virtual (Nokos), Top Up Game, Pulsa, Paket Data, dan Bayar Tagihan.",
+      "currenciesAccepted": "IDR, USD, MYR, USDT",
+      "paymentAccepted": "QRIS, Bank Transfer, OVO, DANA, GoPay, Kripto",
+      "priceRange": "Rp 2.000 – Rp 500.000",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Produk Digital Zuxop",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Apps Premium", "url": "https://zuxop.com/products" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Nomor Virtual (Nokos)", "url": "https://zuxop.com/nokos" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Top Up Game", "url": "https://zuxop.com/games" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "PPOB & Tagihan", "url": "https://zuxop.com/ppob" } }
+        ]
+      }
+    }
+    </script>
+
+    <!-- Schema: SiteNavigationElement -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Navigasi Utama Zuxop",
+      "itemListElement": [
+        { "@type": "SiteNavigationElement", "position": 1, "name": "Apps Premium", "url": "https://zuxop.com/products" },
+        { "@type": "SiteNavigationElement", "position": 2, "name": "Nomor Virtual", "url": "https://zuxop.com/nokos" },
+        { "@type": "SiteNavigationElement", "position": 3, "name": "Top Up Game", "url": "https://zuxop.com/games" },
+        { "@type": "SiteNavigationElement", "position": 4, "name": "PPOB", "url": "https://zuxop.com/ppob" },
+        { "@type": "SiteNavigationElement", "position": 5, "name": "Affiliate", "url": "https://zuxop.com/affiliate" },
+        { "@type": "SiteNavigationElement", "position": 6, "name": "Fee Calculator", "url": "https://zuxop.com/fee-calculator" }
+      ]
+    }
+    </script>
+
+
+  </head>
+
+  <body>
+    <div id="zuxop-boot" style="position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0f172a;color:#f8fafc;font-family:Poppins,Inter,system-ui,-apple-system,sans-serif;padding:1.5rem;text-align:center;min-height:100vh">
+      <div style="width:48px;height:48px;border:4px solid rgba(99,102,241,0.2);border-top-color:#6366f1;border-radius:50%;animation:zuxop-spin 0.9s linear infinite;margin-bottom:1.25rem"></div>
+      <div style="font-size:1.125rem;font-weight:600;margin-bottom:0.5rem;letter-spacing:0.01em">Memuat Zuxop...</div>
+      <div id="zuxop-boot-status" style="font-size:0.875rem;color:#94a3b8;max-width:28rem;line-height:1.5">Menyiapkan halaman, mohon tunggu sebentar.</div>
+      <div id="zuxop-boot-recovery" style="display:none;margin-top:1.5rem;flex-direction:column;gap:0.75rem;align-items:center">
+        <div id="zuxop-boot-error" style="display:none;max-width:36rem;padding:0.75rem 1rem;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.3);border-radius:0.5rem;font-size:0.8125rem;color:#fca5a5;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;text-align:left;white-space:pre-wrap;word-break:break-word;max-height:12rem;overflow:auto"></div>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;justify-content:center">
+          <button type="button" onclick="location.reload(true)" style="padding:0.625rem 1.25rem;background:#6366f1;color:#fff;border:0;border-radius:0.5rem;font-weight:600;font-size:0.875rem;cursor:pointer;font-family:inherit">Refresh Halaman</button>
+          <button type="button" onclick="(function(){if('caches'in window){caches.keys().then(function(n){n.forEach(function(k){caches.delete(k)})}).then(function(){location.reload(true)})}else{location.reload(true)}})()" style="padding:0.625rem 1.25rem;background:transparent;color:#cbd5e1;border:1px solid #475569;border-radius:0.5rem;font-weight:600;font-size:0.875rem;cursor:pointer;font-family:inherit">Hapus Cache & Refresh</button>
+        </div>
+      </div>
+    </div>
+    <div id="root"></div>
+    <style>
+      @keyframes zuxop-spin{to{transform:rotate(360deg)}}
+      #zuxop-boot[hidden]{display:none!important}
+    </style>
+    <script>
+      (function(){
+        try{
+          var boot=document.getElementById('zuxop-boot');
+          var status=document.getElementById('zuxop-boot-status');
+          var recovery=document.getElementById('zuxop-boot-recovery');
+          var errBox=document.getElementById('zuxop-boot-error');
+          function showRecovery(msg,isError){
+            if(!recovery)return;
+            recovery.style.display='flex';
+            if(isError&&errBox&&msg){errBox.style.display='block';errBox.textContent=msg}
+            if(status&&isError){status.textContent='Terjadi kesalahan saat memuat halaman.'}
+          }
+          window.__zuxopBootShow=showRecovery;
+          window.addEventListener('error',function(e){
+            var m=(e&&e.message?e.message:'Unknown error')+(e&&e.filename?' ('+e.filename+':'+e.lineno+')':'');
+            showRecovery(m,true);
+          });
+          window.addEventListener('unhandledrejection',function(e){
+            var r=e&&e.reason;var m=r&&r.message?r.message:(typeof r==='string'?r:JSON.stringify(r));
+            showRecovery('Promise rejected: '+m,true);
+          });
+          setTimeout(function(){
+            if(boot&&!boot.hidden){showRecovery('Halaman butuh waktu lama untuk dimuat.',false)}
+          },10000);
+          if('serviceWorker'in navigator){
+            navigator.serviceWorker.getRegistration().then(function(reg){
+              if(reg&&reg.active){
+                try{reg.active.postMessage({type:'PING_VERSION'})}catch(_){}
+              }
+            }).catch(function(){});
+          }
+          // Hide the boot loader when React signals it has mounted. The app
+          // dispatches the 'zuxop:ready' event from main.tsx once it has
+          // rendered the first page. This is the ONLY signal we trust; we
+          // do NOT rely on MutationObserver because React may render into
+          // portals or commit multiple times before content is visible.
+          function hideBoot(){
+            if(!boot||boot.hidden)return;
+            boot.style.transition='opacity 0.3s ease';
+            boot.style.opacity='0';
+            setTimeout(function(){boot.hidden=true},320);
+            window.removeEventListener('zuxop:ready',hideBoot);
+          }
+          window.addEventListener('zuxop:ready',hideBoot);
+          // Safety: also hide after 8s regardless, so a stuck app never
+          // leaves the user staring at the loader forever.
+          setTimeout(hideBoot,8000);
+        }catch(_){}
+      })();
+    </script>
+
+
+
+    <noscript>
+      <div style="max-width:1200px;margin:0 auto;padding:2rem;font-family:Poppins,Inter,sans-serif;background:#0f172a;color:#f8fafc;min-height:100vh">
+        <header style="margin-bottom:2rem">
+          <h1 style="font-size:2rem;font-weight:700;margin:0 0 1rem;color:#3b82f6">Zuxop — Marketplace Digital Terpercaya</h1>
+          <p style="font-size:1.125rem;color:#94a3b8;line-height:1.6">Marketplace digital terpercaya untuk Apps Premium, Nomor Virtual (Nokos), Top Up Game, Pulsa, Paket Data, dan Bayar Tagihan. Proses instant 24/7 dengan harga terjangkau.</p>
+        </header>
+        <nav style="margin-bottom:2rem">
+          <ul style="list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:1rem">
+            <li><a href="/products" style="color:#3b82f6;text-decoration:none;font-weight:500">Apps Premium</a></li>
+            <li><a href="/nokos" style="color:#3b82f6;text-decoration:none;font-weight:500">Nomor Virtual</a></li>
+            <li><a href="/games" style="color:#3b82f6;text-decoration:none;font-weight:500">Top Up Game</a></li>
+            <li><a href="/ppob" style="color:#3b82f6;text-decoration:none;font-weight:500">PPOB</a></li>
+            <li><a href="/jasa" style="color:#3b82f6;text-decoration:none;font-weight:500">Jasa Digital</a></li>
+            <li><a href="/articles" style="color:#3b82f6;text-decoration:none;font-weight:500">Artikel</a></li>
+            <li><a href="/faq" style="color:#3b82f6;text-decoration:none;font-weight:500">FAQ</a></li>
+          </ul>
+        </nav>
+        <section style="background:#1e293b;padding:1.5rem;border-radius:0.5rem;margin-bottom:2rem">
+          <h2 style="margin:0 0 1rem;color:#3b82f6">Kenapa Pilih Zuxop?</h2>
+          <ul style="list-style:none;padding:0;margin:0">
+            <li style="padding:0.5rem 0;color:#cbd5e1">✅ Proses otomatis 1–3 menit</li>
+            <li style="padding:0.5rem 0;color:#cbd5e1">✅ Harga murah & transparan</li>
+            <li style="padding:0.5rem 0;color:#cbd5e1">✅ Garansi resmi untuk semua produk</li>
+            <li style="padding:0.5rem 0;color:#cbd5e1">✅ Support 24 jam via WhatsApp</li>
+            <li style="padding:0.5rem 0;color:#cbd5e1">✅ Cashback ZUX Coin di setiap pembelian</li>
+            <li style="padding:0.5rem 0;color:#cbd5e1">✅ Pembayaran aman via QRIS, Transfer, E-Wallet</li>
+          </ul>
+        </section>
+        <section style="margin-bottom:2rem">
+          <h2 style="color:#3b82f6;margin-bottom:1rem">Layanan Utama</h2>
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem">
+            <div style="background:#1e293b;padding:1rem;border-radius:0.5rem">
+              <h3 style="color:#f8fafc;margin:0 0 0.5rem"><a href="/products" style="color:#3b82f6;text-decoration:none">Apps Premium</a></h3>
+              <p style="color:#94a3b8;margin:0;font-size:0.875rem">Netflix, Spotify, ChatGPT Plus, Canva Pro, Adobe, dan 50+ aplikasi premium lainnya. Harga mulai Rp 10.000.</p>
+            </div>
+            <div style="background:#1e293b;padding:1rem;border-radius:0.5rem">
+              <h3 style="color:#f8fafc;margin:0 0 0.5rem"><a href="/nokos" style="color:#3b82f6;text-decoration:none">Nomor Virtual (Nokos)</a></h3>
+              <p style="color:#94a3b8;margin:0;font-size:0.875rem">Beli nomor virtual dari 180+ negara untuk verifikasi OTP. Harga mulai Rp 2.000, proses instan.</p>
+            </div>
+            <div style="background:#1e293b;padding:1rem;border-radius:0.5rem">
+              <h3 style="color:#f8fafc;margin:0 0 0.5rem"><a href="/games" style="color:#3b82f6;text-decoration:none">Top Up Game</a></h3>
+              <p style="color:#94a3b8;margin:0;font-size:0.875rem">Mobile Legends, Free Fire, PUBG, Genshin Impact, dan 100+ game. Proses otomatis, harga termurah.</p>
+            </div>
+            <div style="background:#1e293b;padding:1rem;border-radius:0.5rem">
+              <h3 style="color:#f8fafc;margin:0 0 0.5rem"><a href="/ppob" style="color:#3b82f6;text-decoration:none">PPOB</a></h3>
+              <p style="color:#94a3b8;margin:0;font-size:0.875rem">Pulsa, Paket Data, Token PLN, PDAM, BPJS, Internet, TV Kabel. Bayar tagihan online 24/7.</p>
+            </div>
+          </div>
+        </section>
+        <section style="margin-bottom:2rem">
+          <h2 style="color:#3b82f6;margin-bottom:1rem">Produk Populer</h2>
+          <ul style="list-style:none;padding:0;columns:2;column-gap:2rem">
+            <li style="padding:0.25rem 0"><a href="/product/netflix-premium" style="color:#f8fafc;text-decoration:none">Netflix Premium</a></li>
+            <li style="padding:0.25rem 0"><a href="/product/spotify-premium" style="color:#f8fafc;text-decoration:none">Spotify Premium</a></li>
+            <li style="padding:0.25rem 0"><a href="/product/chatgpt-plus" style="color:#f8fafc;text-decoration:none">ChatGPT Plus</a></li>
+            <li style="padding:0.25rem 0"><a href="/product/canva-pro" style="color:#f8fafc;text-decoration:none">Canva Pro</a></li>
+            <li style="padding:0.25rem 0"><a href="/product/youtube-premium" style="color:#f8fafc;text-decoration:none">YouTube Premium</a></li>
+            <li style="padding:0.25rem 0"><a href="/product/claude-ai" style="color:#f8fafc;text-decoration:none">Claude AI Pro</a></li>
+            <li style="padding:0.25rem 0"><a href="/product/microsoft-365" style="color:#f8fafc;text-decoration:none">Microsoft 365</a></li>
+            <li style="padding:0.25rem 0"><a href="/product/nordvpn" style="color:#f8fafc;text-decoration:none">NordVPN</a></li>
+          </ul>
+        </section>
+        <footer style="text-align:center;color:#64748b;font-size:0.875rem;padding-top:2rem;border-top:1px solid #334155">
+          <p>&copy; 2026 Zuxop. Marketplace digital terpercaya — Apps Premium, Nokos, Top Up Game & PPOB.</p>
+          <p>WhatsApp: +62-858-3027-7488 | Instagram: @zuxop.store</p>
+        </footer>
+      </div>
+    </noscript>
+
+    <script type="module" src="/src/main.tsx"></script>
+
+  </body>
+</html>

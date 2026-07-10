@@ -1,0 +1,6 @@
+Contact: mailto:security@zuxop.com
+Expires: 2027-06-03T00:00:00.000Z
+Preferred-Languages: id, en
+Canonical: https://zuxop.com/.well-known/security.txt
+Policy: https://zuxop.com/privacy
+Acknowledgments: https://zuxop.com/.well-known/security.txt

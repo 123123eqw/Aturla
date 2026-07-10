@@ -1,0 +1,60 @@
+/* Customer Reviews Animation */
+.track-left {
+  animation: scrollLeft 30s linear infinite;
+}
+
+.track-right {
+  animation: scrollRight 35s linear infinite;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scrollRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Testimonial Section Animation */
+.testimonial-scroll-left {
+  animation: testimonial-scroll-left-keyframes 30s linear infinite;
+}
+
+.testimonial-scroll-right {
+  animation: testimonial-scroll-right-keyframes 30s linear infinite;
+}
+
+@keyframes testimonial-scroll-left-keyframes {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes testimonial-scroll-right-keyframes {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

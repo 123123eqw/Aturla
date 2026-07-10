@@ -1,0 +1,278 @@
+# =============================================
+# URLS FOR GOOGLE SEARCH CONSOLE INDEXING
+# Domain: https://www.zuxop.com
+# Generated: April 30, 2026
+# =============================================
+
+# =============================================
+# 1. HOMEPAGE & MAIN PAGES (Priority: High)
+# =============================================
+https://www.zuxop.com/
+https://www.zuxop.com/products
+https://www.zuxop.com/categories
+https://www.zuxop.com/articles
+https://www.zuxop.com/cara-order
+https://www.zuxop.com/coin-cashback
+https://www.zuxop.com/wishlist
+https://www.zuxop.com/compare
+
+# =============================================
+# 2. PPOB & VOUCHER PAGES (Priority: High)
+# =============================================
+https://www.zuxop.com/ppob
+https://www.zuxop.com/pulsa
+https://www.zuxop.com/paket-data
+https://www.zuxop.com/listrik
+https://www.zuxop.com/pdam
+https://www.zuxop.com/bpjs
+https://www.zuxop.com/voucher
+https://www.zuxop.com/games
+https://www.zuxop.com/jasa
+
+# =============================================
+# 3. NOKOS - MAIN PAGE (Priority: High)
+# =============================================
+https://www.zuxop.com/nokos
+
+# =============================================
+# 4. NOKOS - PER NEGARA (180+ Countries)
+# Slug format: lowercase, space -> hyphen, remove special chars
+# =============================================
+
+# POPULAR COUNTRIES (Index Priority: High)
+https://www.zuxop.com/nokos/amerika-serikat
+https://www.zuxop.com/nokos/inggris
+https://www.zuxop.com/nokos/india
+https://www.zuxop.com/nokos/indonesia
+https://www.zuxop.com/nokos/malaysia
+https://www.zuxop.com/nokos/singapura
+https://www.zuxop.com/nokos/thailand
+https://www.zuxop.com/nokos/vietnam
+https://www.zuxop.com/nokos/filipina
+https://www.zuxop.com/nokos/jepang
+https://www.zuxop.com/nokos/korea-selatan
+https://www.zuxop.com/nokos/china
+https://www.zuxop.com/nokos/hong-kong
+https://www.zuxop.com/nokos/taiwan
+https://www.zuxop.com/nokos/australia
+https://www.zuxop.com/nokos/kanada
+https://www.zuxop.com/nokos/jerman
+https://www.zuxop.com/nokos/prancis
+https://www.zuxop.com/nokos/belanda
+https://www.zuxop.com/nokos/italia
+https://www.zuxop.com/nokos/spanyol
+https://www.zuxop.com/nokos/rusia
+https://www.zuxop.com/nokos/turki
+https://www.zuxop.com/nokos/arab-saudi
+https://www.zuxop.com/nokos/uni-emirat-arab
+https://www.zuxop.com/nokos/mesir
+https://www.zuxop.com/nokos/nigeria
+https://www.zuxop.com/nokos/afrika-selatan
+https://www.zuxop.com/nokos/brasil
+https://www.zuxop.com/nokos/meksiko
+https://www.zuxop.com/nokos/argentina
+
+# ASIA & SEA (Priority: Medium-High)
+https://www.zuxop.com/nokos/pakistan
+https://www.zuxop.com/nokos/bangladesh
+https://www.zuxop.com/nokos/sri-lanka
+https://www.zuxop.com/nokos/nepal
+https://www.zuxop.com/nokos/myanmar
+https://www.zuxop.com/nokos/kamboja
+https://www.zuxop.com/nokos/laos
+https://www.zuxop.com/nokos/mongolia
+https://www.zuxop.com/nokos/kazakhstan
+https://www.zuxop.com/nokos/uzbekistan
+https://www.zuxop.com/nokos/azerbaijan
+https://www.zuxop.com/nokos/georgia
+https://www.zuxop.com/nokos/armenia
+https://www.zuxop.com/nokos/kyrgyzstan
+https://www.zuxop.com/nokos/tajikistan
+https://www.zuxop.com/nokos/turkmenistan
+https://www.zuxop.com/nokos/afganistan
+https://www.zuxop.com/nokos/korea-utara
+https://www.zuxop.com/nokos/bhutan
+https://www.zuxop.com/nokos/maladewa
+https://www.zuxop.com/nokos/brunei
+https://www.zuxop.com/nokos/timor-leste
+
+# MIDDLE EAST (Priority: Medium)
+https://www.zuxop.com/nokos/iran
+https://www.zuxop.com/nokos/irak
+https://www.zuxop.com/nokos/kuwait
+https://www.zuxop.com/nokos/qatar
+https://www.zuxop.com/nokos/oman
+https://www.zuxop.com/nokos/bahrain
+https://www.zuxop.com/nokos/yordania
+https://www.zuxop.com/nokos/lebanon
+https://www.zuxop.com/nokos/suriah
+https://www.zuxop.com/nokos/yaman
+https://www.zuxop.com/nokos/israel
+
+# EUROPE - WEST & NORTH (Priority: Medium)
+https://www.zuxop.com/nokos/swedia
+https://www.zuxop.com/nokos/norwegia
+https://www.zuxop.com/nokos/denmark
+https://www.zuxop.com/nokos/finlandia
+https://www.zuxop.com/nokos/polandia
+https://www.zuxop.com/nokos/ukraina
+https://www.zuxop.com/nokos/rumania
+https://www.zuxop.com/nokos/ceko
+https://www.zuxop.com/nokos/hungaria
+https://www.zuxop.com/nokos/austria
+https://www.zuxop.com/nokos/swiss
+https://www.zuxop.com/nokos/belgium
+https://www.zuxop.com/nokos/portugal
+https://www.zuxop.com/nokos/yunani
+https://www.zuxop.com/nokos/belarus
+https://www.zuxop.com/nokos/moldova
+https://www.zuxop.com/nokos/slovenia
+https://www.zuxop.com/nokos/kroasia
+https://www.zuxop.com/nokos/bosnia-dan-herzegovina
+https://www.zuxop.com/nokos/serbia
+https://www.zuxop.com/nokos/montenegro
+https://www.zuxop.com/nokos/kosovo
+https://www.zuxop.com/nokos/makedonia-utara
+https://www.zuxop.com/nokos/albania
+https://www.zuxop.com/nokos/bulgaria
+https://www.zuxop.com/nokos/slovakia
+https://www.zuxop.com/nokos/luxembourg
+https://www.zuxop.com/nokos/islandia
+https://www.zuxop.com/nokos/ireland
+https://www.zuxop.com/nokos/estonia
+https://www.zuxop.com/nokos/latvia
+https://www.zuxop.com/nokos/lithuania
+https://www.zuxop.com/nokos/malta
+https://www.zuxop.com/nokos/siprus
+https://www.zuxop.com/nokos/liechtenstein
+https://www.zuxop.com/nokos/monako
+https://www.zuxop.com/nokos/andorra
+https://www.zuxop.com/nokos/san-marino
+https://www.zuxop.com/nokos/vatikan
+
+# AFRICA (Priority: Medium)
+https://www.zuxop.com/nokos/kenya
+https://www.zuxop.com/nokos/tanzania
+https://www.zuxop.com/nokos/uganda
+https://www.zuxop.com/nokos/ghana
+https://www.zuxop.com/nokos/kamerun
+https://www.zuxop.com/nokos/zimbabwe
+https://www.zuxop.com/nokos/zambia
+https://www.zuxop.com/nokos/botswana
+https://www.zuxop.com/nokos/senegal
+https://www.zuxop.com/nokos/mali
+https://www.zuxop.com/nokos/guinea
+https://www.zuxop.com/nokos/rwanda
+https://www.zuxop.com/nokos/ethiopia
+https://www.zuxop.com/nokos/madagaskar
+https://www.zuxop.com/nokos/mauritius
+https://www.zuxop.com/nokos/maroko
+https://www.zuxop.com/nokos/aljazair
+https://www.zuxop.com/nokos/tunisia
+https://www.zuxop.com/nokos/libya
+https://www.zuxop.com/nokos/sudan
+
+# AMERICAS - CENTRAL & CARIBBEAN (Priority: Medium)
+https://www.zuxop.com/nokos/kuba
+https://www.zuxop.com/nokos/jamaika
+https://www.zuxop.com/nokos/haiti
+https://www.zuxop.com/nokos/republik-dominika
+https://www.zuxop.com/nokos/puerto-riko
+https://www.zuxop.com/nokos/bahama
+https://www.zuxop.com/nokos/bermuda
+https://www.zuxop.com/nokos/kepulauan-cayman
+https://www.zuxop.com/nokos/turks-dan-caicos
+https://www.zuxop.com/nokos/montserrat
+https://www.zuxop.com/nokos/antigua-dan-barbuda
+https://www.zuxop.com/nokos/saint-kitts-dan-nevis
+https://www.zuxop.com/nokos/dominika
+https://www.zuxop.com/nokos/saint-lucia
+https://www.zuxop.com/nokos/saint-vincent-dan-grenadines
+https://www.zuxop.com/nokos/barbados
+https://www.zuxop.com/nokos/grenada
+https://www.zuxop.com/nokos/trinidad-dan-tobago
+https://www.zuxop.com/nokos/kepulauan-virgin-as
+https://www.zuxop.com/nokos/kepulauan-virgin-britania
+https://www.zuxop.com/nokos/aruba
+https://www.zuxop.com/nokos/curacao
+https://www.zuxop.com/nokos/bonaire
+https://www.zuxop.com/nokos/saba
+https://www.zuxop.com/nokos/sint-eustatius
+https://www.zuxop.com/nokos/sint-maarten
+https://www.zuxop.com/nokos/saint-martin
+https://www.zuxop.com/nokos/saint-barthelemy
+https://www.zuxop.com/nokos/greenland
+https://www.zuxop.com/nokos/guyana-prancis
+
+# OCEANIA & PACIFIC (Priority: Low-Medium)
+https://www.zuxop.com/nokos/fiji
+https://www.zuxop.com/nokos/papua-nugini
+https://www.zuxop.com/nokos/kepulauan-solomon
+https://www.zuxop.com/nokos/vanuatu
+https://www.zuxop.com/nokos/kiribati
+https://www.zuxop.com/nokos/tuvalu
+https://www.zuxop.com/nokos/nauru
+https://www.zuxop.com/nokos/palau
+https://www.zuxop.com/nokos/marshall-islands
+https://www.zuxop.com/nokos/mikronesia
+https://www.zuxop.com/nokos/guam
+https://www.zuxop.com/nokos/samoa-amerika
+https://www.zuxop.com/nokos/samoa
+https://www.zuxop.com/nokos/tonga
+https://www.zuxop.com/nokos/kepulauan-cook
+https://www.zuxop.com/nokos/niue
+https://www.zuxop.com/nokos/tokelau
+https://www.zuxop.com/nokos/pitcairn
+https://www.zuxop.com/nokos/polinesia-prancis
+https://www.zuxop.com/nokos/wallis-dan-futuna
+https://www.zuxop.com/nokos/mayotte
+https://www.zuxop.com/nokos/reunion
+https://www.zuxop.com/nokos/martinique
+https://www.zuxop.com/nokos/guadeloupe
+https://www.zuxop.com/nokos/saint-pierre-dan-miquelon
+https://www.zuxop.com/nokos/kaledonia-baru
+https://www.zuxop.com/nokos/seychelles
+
+# TERRITORIES & ISLANDS (Priority: Low)
+https://www.zuxop.com/nokos/kepulauan-faroe
+https://www.zuxop.com/nokos/isle-of-man
+https://www.zuxop.com/nokos/jersey
+https://www.zuxop.com/nokos/guernsey
+https://www.zuxop.com/nokos/gibraltar
+
+# =============================================
+# 5. AFFILIATE & SHOPEE (Priority: Medium)
+# =============================================
+https://www.zuxop.com/affiliate/leaderboard
+https://www.zuxop.com/shopee
+https://www.zuxop.com/shopee-affiliate
+https://www.zuxop.com/affiliate/shopee
+https://www.zuxop.com/affiliate/shopee/catalog
+
+# =============================================
+# 6. LEGAL & INFO PAGES (Priority: Medium)
+# =============================================
+https://www.zuxop.com/terms
+https://www.zuxop.com/privacy
+https://www.zuxop.com/refund
+https://www.zuxop.com/faq
+
+# =============================================
+# 7. COMING SOON PAGES (Optional - Low Priority)
+# =============================================
+https://www.zuxop.com/ppob/internet
+https://www.zuxop.com/ppob/tv
+https://www.zuxop.com/ppob/emoney
+https://www.zuxop.com/ppob/pascabayar
+
+# =============================================
+# TOTAL URLS: ~280+ Pages
+# =============================================
+# Priority Indexing Order:
+# 1. Homepage & Products (Day 1)
+# 2. PPOB Pages (Day 1-2)
+# 3. Nokos Popular Countries (Day 2-3)
+# 4. Nokos Asia/Europe (Day 3-5)
+# 5. Nokos Africa/Americas (Day 5-7)
+# 6. Affiliate & Legal (Day 7)
+# =============================================

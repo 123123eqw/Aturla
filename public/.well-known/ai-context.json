@@ -1,0 +1,31 @@
+{
+  "name": "Zuxop",
+  "url": "https://zuxop.com",
+  "description": "Marketplace digital terpercaya di Indonesia untuk Apps Premium, Nomor Virtual (Nokos), Top Up Game, PPOB, dan Jasa Digital.",
+  "contact": {
+    "email": "support@zuxop.com",
+    "phone": "+62-858-3027-7488",
+    "whatsapp": "https://wa.me/6285830277488"
+  },
+  "social": {
+    "instagram": "https://instagram.com/zuxop.store",
+    "twitter": "https://twitter.com/zuxopstore",
+    "telegram": "https://t.me/zuxopstore",
+    "youtube": "https://youtube.com/@zuxopstore",
+    "tiktok": "https://tiktok.com/@zuxopstore"
+  },
+  "services": [
+    "Apps Premium",
+    "Virtual Number (Nokos)",
+    "Top Up Game",
+    "PPOB",
+    "Jasa Digital"
+  ],
+  "languages": ["id", "en", "ms"],
+  "countries": ["ID", "MY", "SG", "PH", "TH", "VN"],
+  "entity_type": "OnlineStore",
+  "llms_txt": "https://zuxop.com/llms.txt",
+  "llms_full": "https://zuxop.com/llms-full.txt",
+  "entity_json_ld": "https://zuxop.com/entity.json",
+  "sitemap": "https://zuxop.com/sitemap.xml"
+}

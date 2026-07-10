@@ -1,0 +1,4 @@
+Kembali buttons found: 0
+Saved verify-sering.png
+Heading "Sering Dibeli Bersama" box: 179x20px
+JS errors: NONE

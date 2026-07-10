@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!--
+      CSP is now served as a response header by Vercel (vercel.json). Centralising
+      the policy in one place makes audits simpler and prevents drift between
+      the dev meta tag and the production header.
+    -->
+
+  <!-- Cache: Let Vercel CDN handle caching via headers, not meta tags -->
+  <!-- Last deploy: 2026-07-08 -->
+
+  <!-- Critical Resource Hints -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cwuyvdujjyflquoksqww.supabase.co" crossorigin />
+  <link rel="dns-prefetch" href="https://img.icons8.com" />
+  <link rel="dns-prefetch" href="https://flagcdn.com" />
+
+  <!--
+    LCP Image Preload — first product image (Alight Motion / Canva) is the
+    Largest Contentful Paint element on both mobile and desktop.
+    Preloading it here eliminates the 1800ms "Resource load delay" reported
+    by PageSpeed, because the browser discovers it before JS has run.
+    imagesrcset covers 1x and 2x so all DPR ratios get the right size.
+  -->
+  <link rel="preload" as="image" href="/images/bouquets/hero-bouquet.webp"
+    imagesrcset="/images/bouquets/hero-bouquet.webp 200w" fetchpriority="high" />
+
+  <!--
+      Speculation Rules API — prefetch halaman yang paling sering dibuka
+      setelah homepage. Browser mendownload halaman ini saat idle (tidak ada
+      network activity) sehingga navigasi ke /products terasa instant.
+
+      Browser support: Chrome 109+, Edge 109+. Diabaikan oleh browser lain.
+      Tidak mempengaruhi SEO — hanya hint untuk browser.
+    -->
+  <script type="speculationrules">
+    {
+      "prefetch": [
+        {
+          "urls": ["/id/products", "/products"],
+          "eagerness": "moderate"
+        }
+      ],
+      "prerender": [
+        {
+          "where": { "href_matches": "/id/products" },
+          "eagerness": "conservative"
+        }
+      ]
+    }
+    </script>
+
+  <!-- OG image is only used in <meta property="og:image"> tags (social sharing),
+         NOT visually rendered on the page. A <link rel="preload"> here causes the
+         "preloaded but not used" browser warning because the image is never painted.
+         Social crawlers (Facebook, Twitter) parse the og:image meta tag separately. -->
+
+  <!-- Favicon loaded normally (preloaded resources warning fixed) -->
+  <!-- Note: Vite will inject correct modulepreload during build -->
+
+  <!-- Critical CSS inline placeholder (replaced during build) -->
+  <style id="critical-css">
+    /* Critical above-the-fold styles */
+    *,
+    ::before,
+    ::after {
+      box-sizing: border-box;
+      border-width: 0;
+      border-style: solid;
+      border-color: #e5e7eb
+    }
+
+    html {
+      line-height: 1.5;
+      -webkit-text-size-adjust: 100%;
+      -moz-tab-size: 4;
+      tab-size: 4;
+      font-family: Poppins, Inter, system-ui, sans-serif
+    }
+
+    body {
+      margin: 0;
+      line-height: inherit;
+      background-color: #ffffff;
+      color: #111827
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #030712;
+        color: #f8fafc
+      }
+    }
+
+    #root {
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0
+    }
+
+    /* Reserve height for above-the-fold sections to prevent CLS.
+       These match the exact dimensions of the rendered components. */
+
+    /* Header: fixed 80px height (pt-20 = 80px on main) */
+    .pt-20 {
+      padding-top: 5rem
+    }
+
+    /* Product grid section: reserve min-height so page doesn't jump
+       when JS hydrates and injects 30 product cards */
+    #products {
+      min-height: 600px;
+      contain: layout style;
+    }
+
+    /* Product card image: enforce aspect-ratio before image loads */
+    #products img {
+      aspect-ratio: 1 / 1;
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Promo banner: fixed height to prevent shift */
+    #promo-banner {
+      min-height: 80px;
+    }
+  </style>
+
+  <!-- Fonts — load with font-display=swap to prevent layout shift.
+    Using media="print" trick for async load at lower priority,
+    then swapped to media="all" by fonts-loader.js after window.onload.
+    Preload the Google Fonts CSS early so woff2 files are discovered ASAP. -->
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+    crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+    media="print" id="aturla-fonts-stylesheet" crossorigin />
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" />
+  </noscript>
+  <script src="/fonts-loader.js" defer></script>
+
+  <link rel="manifest" href="/manifest.json" />
+
+  <!-- Icons -->
+  <link rel="apple-touch-icon" href="/icons/icon-192x192.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/icons/icon-96x96.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+
+  <!-- Primary Meta -->
+  <title>Aturla – Buket Bunga Handmade Premium untuk Momen Spesial</title>
+  <meta name="description"
+    content="Toko buket bunga handmade premium. Bunga segar pilihan, dibuat dengan cinta untuk wisuda, ulang tahun, anniversary, pernikahan, dan setiap momen spesialmu.">
+  <meta name="keywords"
+    content="buket bunga, buket wisuda, buket ulang tahun, buket anniversary, buket pernikahan, toko bunga, custom bouquet, buket handmade premium, money bouquet, snack bouquet, doll bouquet, hampers, aturla">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://aturla.com/" />
+
+  <!-- Search Engine Verification -->
+  <meta name="google-site-verification" content="5V7TWMcvY1CO3wWPrDYA2WDDmlcawKAtthMr2QnTYnM">
+  <meta name="msvalidate.01" content="239D5B55F52980549ED332A84267E36A">
+  <meta name="yandex-verification" content="6d8bc0983180f87f">
+
+  <!-- Geo & International Targeting -->
+  <!-- Primary market: Indonesia, Secondary: Malaysia, Global (Nokos serves 180+ countries) -->
+  <meta name="geo.region" content="ID">
+  <meta name="geo.placename" content="Indonesia">
+  <meta name="language" content="Indonesian, English, Malay">
+  <meta name="content-language" content="id, en, ms">
+  <meta name="target" content="all">
+  <meta name="audience" content="all">
+  <meta name="distribution" content="global">
+  <meta name="coverage" content="Worldwide">
+  <meta name="rating" content="General">
+
+  <!-- IndexNow Key -->
+  <link rel="indexnow" href="https://aturla.com/indexnow.txt">
+
+  <!-- Hreflang — International language targeting -->
+  <link rel="alternate" hreflang="id" href="https://aturla.com/id/">
+  <link rel="alternate" hreflang="en" href="https://aturla.com/en/">
+  <link rel="alternate" hreflang="id-ID" href="https://aturla.com/id/">
+  <link rel="alternate" hreflang="en-US" href="https://aturla.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://aturla.com/id/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aturla.com/">
+  <meta property="og:title" content="Aturla – Buket Bunga Handmade Premium untuk Momen Spesial">
+  <meta property="og:description"
+    content="Toko buket bunga handmade premium. Bunga segar pilihan, dibuat dengan cinta untuk wisuda, ulang tahun, anniversary, pernikahan, dan setiap momen spesialmu.">
+  <meta property="og:image" content="https://aturla.com/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aturla – Toko Buket Bunga Handmade Premium">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Aturla">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@aturlastore">
+  <meta name="twitter:title" content="Aturla – Buket Bunga Handmade Premium untuk Momen Spesial">
+  <meta name="twitter:description"
+    content="Toko buket bunga handmade premium. Bunga segar pilihan, dibuat dengan cinta untuk wisuda, ulang tahun, anniversary, pernikahan, dan setiap momen spesialmu.">
+  <meta name="twitter:image" content="https://aturla.com/og-image.jpg">
+
+  <!-- PWA & Mobile -->
+  <meta name="theme-color" content="#C8796A" />
+  <meta name="application-name" content="Aturla" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Aturla" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="msapplication-TileColor" content="#C8796A" />
+
+  <!-- Schema: Organization -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://aturla.com/#organization",
+      "name": "Aturla",
+      "alternateName": ["Aturla Store", "Aturla Bouquet", "aturla.com"],
+      "url": "https://aturla.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://aturla.com/icons/icon-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://aturla.com/og-image.jpg",
+      "description": "Aturla adalah toko buket bunga handmade premium di Indonesia. Menyediakan buket bunga segar untuk wisuda, ulang tahun, anniversary, pernikahan, dan berbagai momen spesial lainnya.",
+      "foundingDate": "2023",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+62-858-3027-7488",
+        "availableLanguage": ["Indonesian"],
+        "areaServed": "ID",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "opens": "08:00",
+          "closes": "21:00",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
+        }
+      },
+      "areaServed": {"@type": "Country", "name": "Indonesia"},
+      "knowsAbout": [
+        "Buket Bunga Handmade",
+        "Custom Bouquet",
+        "Buket Wisuda",
+        "Buket Ulang Tahun",
+        "Anniversary Bouquet",
+        "Wedding Bouquet",
+        "Money Bouquet",
+        "Snack Bouquet",
+        "Pre Order Buket",
+        "Same Day Delivery Bunga"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/aturla.store",
+        "https://www.tiktok.com/@aturla.store",
+        "https://www.facebook.com/aturla.store"
+      ]
+    }
+    </script>
+
+  <!-- Schema: WebSite -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Aturla",
+      "url": "https://aturla.com",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://aturla.com/?search={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+  <!-- Schema: FlowerShop / LocalBusiness -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Florist",
+      "name": "Aturla",
+      "url": "https://aturla.com",
+      "logo": "https://aturla.com/icons/icon-512x512.png",
+      "image": "https://aturla.com/og-image.jpg",
+      "description": "Toko buket bunga handmade premium untuk wisuda, ulang tahun, anniversary, pernikahan, dan setiap momen spesial.",
+      "currenciesAccepted": "IDR",
+      "paymentAccepted": "Transfer Bank, GoPay, OVO, DANA, ShopeePay, QRIS",
+      "priceRange": "Rp 50.000 – Rp 500.000",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Koleksi Buket Aturla",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Buket Bunga", "url": "https://aturla.com/products" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Money Bouquet", "url": "https://aturla.com/products" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Snack Bouquet", "url": "https://aturla.com/products" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Custom Bouquet", "url": "https://aturla.com/custom-bouquet" } }
+        ]
+      }
+    }
+    </script>
+
+  <!-- Schema: SiteNavigationElement -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Navigasi Utama Aturla",
+      "itemListElement": [
+        { "@type": "SiteNavigationElement", "position": 1, "name": "Beranda", "url": "https://aturla.com/" },
+        { "@type": "SiteNavigationElement", "position": 2, "name": "Shop", "url": "https://aturla.com/products" },
+        { "@type": "SiteNavigationElement", "position": 3, "name": "Custom Bouquet", "url": "https://aturla.com/custom-bouquet" },
+        { "@type": "SiteNavigationElement", "position": 4, "name": "Pre Order", "url": "https://aturla.com/pre-order" },
+        { "@type": "SiteNavigationElement", "position": 5, "name": "Galeri", "url": "https://aturla.com/gallery" },
+        { "@type": "SiteNavigationElement", "position": 6, "name": "Tentang Kami", "url": "https://aturla.com/about" }
+      ]
+    }
+    </script>
+
+
+</head>
+
+<body>
+  <div id="root"></div>
+
+
+
+  <noscript>
+    <div
+      style="max-width:1200px;margin:0 auto;padding:2rem;font-family:Poppins,Inter,sans-serif;background:#fff8f7;color:#3d1a14;min-height:100vh">
+      <header style="margin-bottom:2rem">
+        <h1 style="font-size:2rem;font-weight:700;margin:0 0 1rem;color:#C8796A">Aturla — Buket Bunga Handmade Premium
+        </h1>
+        <p style="font-size:1.125rem;color:#8a5a52;line-height:1.6">Toko buket bunga handmade premium untuk wisuda,
+          ulang tahun, anniversary, pernikahan, dan setiap momen spesial dalam hidupmu.</p>
+      </header>
+      <nav style="margin-bottom:2rem">
+        <ul style="list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:1rem">
+          <li><a href="/products" style="color:#C8796A;text-decoration:none;font-weight:500">Semua Produk</a></li>
+          <li><a href="/custom-bouquet" style="color:#C8796A;text-decoration:none;font-weight:500">Custom Bouquet</a>
+          </li>
+          <li><a href="/pre-order" style="color:#C8796A;text-decoration:none;font-weight:500">Pre Order</a></li>
+          <li><a href="/gallery" style="color:#C8796A;text-decoration:none;font-weight:500">Galeri</a></li>
+          <li><a href="/about" style="color:#C8796A;text-decoration:none;font-weight:500">Tentang Kami</a></li>
+          <li><a href="/contact" style="color:#C8796A;text-decoration:none;font-weight:500">Kontak</a></li>
+          <li><a href="/faq" style="color:#C8796A;text-decoration:none;font-weight:500">FAQ</a></li>
+        </ul>
+      </nav>
+      <footer style="text-align:center;color:#b08882;font-size:0.875rem;padding-top:2rem;border-top:1px solid #f0d8d4">
+        <p>&copy; 2026 Aturla. Toko buket bunga handmade premium — Every bouquet tells a story.</p>
+        <p>WhatsApp: +62-858-3027-7488 | Instagram: @aturla.store</p>
+      </footer>
+    </div>
+  </noscript>
+
+  <script type="module" src="/src/main.tsx"></script>
+
+</body>
+
+</html>

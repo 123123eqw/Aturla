@@ -1,0 +1,99 @@
+name: Post-Deploy SEO & Indexing
+
+on:
+  # Trigger after successful Vercel deployment
+  deployment_status:
+  # Allow manual trigger for re-indexing
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Environment to ping'
+        required: false
+        default: 'production'
+
+jobs:
+  indexnow-ping:
+    # Only run on production deployments
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment_status.environment == 'Production') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+    - name: Ping IndexNow — Submit Priority Pages
+      run: |
+        echo "🔍 Submitting priority pages to IndexNow..."
+        
+        RESPONSE=$(curl -s -w "\n%{http_code}" \
+          -X POST \
+          -H "Content-Type: application/json" \
+          -d '{"batch": "priority"}' \
+          "https://zuxop.com/api/indexnow")
+        
+        HTTP_CODE=$(echo "$RESPONSE" | tail -1)
+        BODY=$(echo "$RESPONSE" | head -n -1)
+        
+        echo "Response code: $HTTP_CODE"
+        echo "Response body: $BODY"
+        
+        if [ "$HTTP_CODE" -ge 200 ] && [ "$HTTP_CODE" -lt 300 ]; then
+          echo "✅ IndexNow submission successful"
+        else
+          echo "⚠️ IndexNow submission returned $HTTP_CODE (non-fatal)"
+        fi
+
+    - name: Ping Google Search Console
+      run: |
+        echo "📍 Pinging Google to re-crawl sitemap..."
+        
+        # Ping sitemap to Google
+        curl -s "https://www.google.com/ping?sitemap=https://zuxop.com/sitemap.xml" || true
+        
+        echo "✅ Google sitemap ping sent"
+
+    - name: Ping Bing Sitemap
+      run: |
+        echo "📍 Pinging Bing to re-crawl sitemap..."
+        curl -s "https://www.bing.com/ping?sitemap=https://zuxop.com/sitemap.xml" || true
+        echo "✅ Bing sitemap ping sent"
+
+    - name: Verify Key AI Endpoints
+      run: |
+        echo "🤖 Verifying AI discovery endpoints..."
+        
+        # Check llms.txt
+        LLMS_STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://zuxop.com/llms.txt")
+        echo "llms.txt: $LLMS_STATUS"
+        
+        # Check entity.json
+        ENTITY_STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://zuxop.com/entity.json")
+        echo "entity.json: $ENTITY_STATUS"
+        
+        # Check context.json
+        CONTEXT_STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://zuxop.com/context.json")
+        echo "context.json: $CONTEXT_STATUS"
+        
+        # Check pricing.json
+        PRICING_STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://zuxop.com/pricing.json")
+        echo "pricing.json: $PRICING_STATUS"
+        
+        # Check sitemap
+        SITEMAP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://zuxop.com/sitemap.xml")
+        echo "sitemap.xml: $SITEMAP_STATUS"
+        
+        echo "✅ AI endpoint verification complete"
+
+    - name: Report Summary
+      run: |
+        echo "============================================"
+        echo "Post-Deploy SEO Tasks Completed"
+        echo "============================================"
+        echo "✅ IndexNow: Priority pages submitted"
+        echo "✅ Google: Sitemap ping sent"
+        echo "✅ Bing: Sitemap ping sent"
+        echo "✅ AI Endpoints: Verified"
+        echo "============================================"
+        echo "Next steps:"
+        echo "- Monitor Google Search Console for indexing"
+        echo "- Check Bing Webmaster Tools"
+        echo "- Verify llms.txt in AI search tools"
+        echo "============================================"

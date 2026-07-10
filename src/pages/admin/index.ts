@@ -1,0 +1,8 @@
+export { default as AdminPage } from './AdminPage';
+export { default as AdminDashboard } from './AdminDashboard';
+export { default as AdminProducts } from './AdminProducts';
+export { default as AdminOrders } from './AdminOrders';
+export { default as AdminUsers } from './AdminUsers';
+export { default as AdminVouchers } from './AdminVouchers';
+export { default as AdminTopups } from './AdminTopups';
+export { default as AdminWithdrawals } from './AdminWithdrawals';

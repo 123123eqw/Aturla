@@ -1,0 +1,9 @@
+export { default as DashboardLayout } from './DashboardLayout';
+export { default as DashboardOverview } from './DashboardOverview';
+export { default as DashboardOrders } from './DashboardOrders';
+export { default as DashboardAccounts } from './DashboardAccounts';
+export { default as DashboardAffiliate } from './DashboardAffiliate';
+export { default as DashboardWithdraw } from './DashboardWithdraw';
+export { default as DashboardProfile } from './DashboardProfile';
+export { default as DashboardNotifications } from './DashboardNotifications';
+export { default as DashboardCoins } from './DashboardCoins';

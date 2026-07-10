@@ -1,0 +1,35 @@
+/* ================================================================
+   ZUXOP ANIMATIONS
+   ================================================================ */
+
+/* Slide up animation for sticky checkout bar */
+@keyframes slide-up {
+  from {
+    transform: translateX(-50%) translateY(120%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Mobile slide up animation */
+@keyframes mobile-slide-up {
+  from {
+    transform: translateY(120%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-mobile-slide-up {
+  animation: mobile-slide-up 0.3s ease-out forwards;
+}

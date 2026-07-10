@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <!-- Zuxop X Symbol -->
+  <g transform="translate(0, 2)">
+    <!-- Left wing -->
+    <path d="M20 5 L30 28 L20 55 L25 55 L35 30 L25 5 Z" fill="currentColor"/>
+    <!-- Right wing -->
+    <path d="M45 5 L35 28 L45 55 L40 55 L30 30 L40 5 Z" fill="currentColor"/>
+    <!-- Top accent -->
+    <path d="M28 2 L32 2 L35 8 L30 5 L25 8 Z" fill="currentColor"/>
+  </g>
+  <!-- ZUXOP Text -->
+  <text x="60" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" fill="currentColor" letter-spacing="2">ZUXOP</text>
+</svg>

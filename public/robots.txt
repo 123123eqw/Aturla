@@ -1,0 +1,195 @@
+# Zuxop Robots.txt
+# Enterprise-grade: Search engines + AI bots + IndexNow
+# Last updated: 2026-06-03
+
+User-agent: *
+Allow: /
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://zuxop.com/sitemap.xml
+
+# LLMs.txt — for AI language models
+# See: https://zuxop.com/llms.txt
+
+# Disallow private/admin pages
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /api/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /login
+Disallow: /register
+Disallow: /auth/
+Disallow: /mock-payment
+Disallow: /invoice/
+Disallow: /access/
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /invite/
+
+# Block query parameter duplicates
+Disallow: /*?sort=
+Disallow: /*?filter=
+Disallow: /*?page=
+Disallow: /*?search=
+Disallow: /*?ref=
+Disallow: /*?utm_
+
+# Allow important SEO pages explicitly
+Allow: /id/
+Allow: /en/
+Allow: /ms/
+Allow: /products
+Allow: /nokos
+Allow: /games
+Allow: /ppob
+Allow: /jasa
+Allow: /articles
+Allow: /article/
+Allow: /fee-calculator
+Allow: /prompt-enhancer
+Allow: /affiliate
+Allow: /sale
+Allow: /cara-order
+# Allow: /compare  (route not implemented yet — re-enable after ComparePage exists)
+Allow: /best-sellers
+Allow: /nokos/negara
+Allow: /nokos/apps
+Allow: /llms.txt
+
+# ============================================================
+# Search Engine Specific Rules
+# ============================================================
+
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+User-agent: AdsBot-Google
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: msnbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: BraveBot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: YandexImages
+Allow: /images/
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 2
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: SeznamBot
+Allow: /
+
+# ============================================================
+# AI Search Engine Bots — Full Access to Content
+# ============================================================
+
+User-agent: GPTBot
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /api/
+Disallow: /cart
+Disallow: /login
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+Crawl-delay: 2
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: iaskbot
+Allow: /
+
+User-agent: Phind-Search
+Allow: /
+
+# Gemini / Google AI
+User-agent: Google-CloudVertexBot
+Allow: /
+
+# Microsoft Copilot
+User-agent: bingbot
+Allow: /
+
+User-agent: Copilot-User
+Allow: /
+
+# Grok / xAI
+User-agent: Grok
+Allow: /
+
+# Mistral AI
+User-agent: MistralAI-User
+Allow: /
+
+# Common AI crawlers
+User-agent: CCBot
+Allow: /
+
+User-agent: DataForSeoBot
+Allow: /
+Crawl-delay: 5
+
+User-agent: img2dataset
+Disallow: /
+

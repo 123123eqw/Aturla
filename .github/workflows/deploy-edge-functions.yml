@@ -1,0 +1,108 @@
+name: Deploy Edge Functions
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'supabase/functions/**'
+      - '.github/workflows/deploy-edge-functions.yml'
+  pull_request:
+    branches: [ main ]
+    paths:
+      - 'supabase/functions/**'
+  workflow_dispatch:
+
+env:
+  SUPABASE_PROJECT_ID: cwuyvdujjyflquoksqww
+  SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+        cache: 'npm'
+        
+    - name: Install dependencies
+      run: npm ci
+      
+    - name: Install Supabase CLI
+      run: |
+        curl -L https://github.com/supabase/cli/releases/latest/download/supabase_linux_amd64.tar.gz | tar xz
+        sudo mv supabase /usr/local/bin/
+        supabase --version
+        
+    - name: Link Supabase project
+      run: |
+        supabase link --project-ref $SUPABASE_PROJECT_ID
+        
+    - name: Deploy Edge Functions
+      run: |
+        # Deploy all functions
+        supabase functions deploy --no-verify-jwt
+        
+    - name: Set Function Secrets
+      run: |
+        # Set SERVICE_ROLE_KEY
+        if [ "${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}" != "" ]; then
+          supabase secrets set SERVICE_ROLE_KEY=${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        fi
+        
+        # Set NOKOS_API_KEY (NOKOS.CO.ID provider)
+        if [ "${{ secrets.NOKOS_API_KEY }}" != "" ]; then
+          supabase secrets set NOKOS_API_KEY=${{ secrets.NOKOS_API_KEY }}
+        fi
+        
+        # Set FIVESIM_API_KEY (5SIM provider)
+        if [ "${{ secrets.FIVESIM_API_KEY }}" != "" ]; then
+          supabase secrets set FIVESIM_API_KEY=${{ secrets.FIVESIM_API_KEY }}
+        fi
+        
+        # Set RESEND_API_KEY if available
+        if [ "${{ secrets.RESEND_API_KEY }}" != "" ]; then
+          supabase secrets set RESEND_API_KEY=${{ secrets.RESEND_API_KEY }}
+        fi
+        
+    - name: Verify deployment
+      run: |
+        echo "Checking deployed functions..."
+        supabase functions list
+        
+  test:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+        cache: 'npm'
+        
+    - name: Install dependencies
+      run: npm ci
+      
+    - name: Install Supabase CLI
+      run: |
+        curl -L https://github.com/supabase/cli/releases/latest/download/supabase_linux_amd64.tar.gz | tar xz
+        sudo mv supabase /usr/local/bin/
+        
+    - name: Validate Edge Functions
+      run: |
+        # Check function syntax
+        for func in supabase/functions/*/index.ts; do
+          if [ -f "$func" ]; then
+            echo "Validating $func..."
+            npx tsc --noEmit --target es2020 --module commonjs "$func" || exit 1
+          fi
+        done

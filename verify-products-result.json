@@ -1,0 +1,24 @@
+[
+  {
+    "name": "desktop",
+    "errors": [],
+    "sections": [
+      "Breadcrumb",
+      "Why Choose Us marquee",
+      "How to Buy section",
+      "Trust section",
+      "FAQ section"
+    ]
+  },
+  {
+    "name": "mobile",
+    "errors": [],
+    "sections": [
+      "Breadcrumb",
+      "Why Choose Us marquee",
+      "How to Buy section",
+      "Trust section",
+      "FAQ section"
+    ]
+  }
+]
