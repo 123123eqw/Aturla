@@ -1,7 +1,13 @@
 // Run migration statements one by one (no CONCURRENTLY - not supported in transaction blocks)
-const PROJECT = 'cwuyvdujjyflquoksqww';
-const BASE_URL = `https://api.supabase.com/v1/projects/${PROJECT}/database/query`;
 
+const PROJECT = 'cwuyvdujjyflquoksqww';
+const TOKEN = process.env.SUPABASE_ACCESS_TOKEN;
+
+if (!TOKEN) {
+  throw new Error('SUPABASE_ACCESS_TOKEN is not set');
+}
+
+const BASE_URL = `https://api.supabase.com/v1/projects/${PROJECT}/database/query`;
 async function runQuery(sql, label) {
   const response = await fetch(BASE_URL, {
     method: 'POST',
